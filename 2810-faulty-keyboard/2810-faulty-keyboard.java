@@ -9,6 +9,6 @@ class Solution {
                 str.append(s.charAt(i));
             }
         } 
-        return new String(str);
+        return str.toString();
     }
 }
