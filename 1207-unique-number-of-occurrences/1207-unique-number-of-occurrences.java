@@ -7,12 +7,10 @@ class Solution {
         Set<Integer> set=new HashSet<>();
         for(Map.Entry<Integer,Integer> entry: map.entrySet()){
  int val=entry.getValue();
- if( set.contains(val)){
+ if(! set.add(val)){
 return false;
  }
- else{
-    set.add(val);
- }
+ 
         }
         return true;
     }
