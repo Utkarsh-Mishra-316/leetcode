@@ -10,19 +10,19 @@
  */
 class Solution {
     public ListNode deleteMiddle(ListNode head) {
-        if(head==null || head.next==null){
+                if(head==null || head.next==null){
             return null;
         }
-         ListNode curr=null;
+
         ListNode slow=head;
         ListNode fast=head;
+        ListNode curr=null;
         while(fast!=null && fast.next!=null){
             curr=slow;
             slow=slow.next;
             fast=fast.next.next;
-            
         }
         curr.next=slow.next;
-         return head;
+        return head;
     }
 }
