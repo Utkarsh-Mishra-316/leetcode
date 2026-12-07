@@ -1,18 +1,17 @@
 class Solution {
     public int largestAltitude(int[] gain) {
-      int [] ans=new int [gain.length+1];
-      ans[0]=0;
-      int sum=0;
-      for(int i=0;i<gain.length;i++){
-        sum+=gain[i];
-ans[i+1]=sum;
-      }
-      int max=0;
-      for(int i=0;i<ans.length;i++){
-        if(ans[i]>max){
-            max=ans[i];
-        }
-      }
-              return max;
+  int n=gain.length;
+        int [] pre=new int[n+1];
+ pre[0]=0;
+ int max=pre[0];
+ int sum=0;
+ for(int i=0;i<n;i++){
+pre[i+1]=gain[i]+sum;
+sum=pre[i+1];
+if(pre[i+1]>max){
+    max=pre[i+1];
+}
+ }
+ return max ;
     }
-} 
+}
