@@ -8,7 +8,8 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-class Solution {
+
+        class Solution {
     public ListNode swapPairs(ListNode head) {
         ListNode dummy=new ListNode(0);
         dummy.next=head;
@@ -24,4 +25,5 @@ class Solution {
         }
         return dummy.next;
     }
+
 }
